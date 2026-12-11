@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!DOCTYPE report PUBLIC "-//JACOCO//DTD Report 1.1//EN" "report.dtd">
+<report name="single">
+    <sessioninfo id="runner-1" start="1700000000000" dump="1700000002000"/>
+    <package name="io/quarkus/bot">
+        <class name="io/quarkus/bot/Single" sourcefilename="Single.java">
+            <method name="&lt;init&gt;" desc="()V" line="3">
+                <counter type="INSTRUCTION" missed="0" covered="3"/>
+                <counter type="METHOD" missed="0" covered="1"/>
+            </method>
+            <counter type="INSTRUCTION" missed="2" covered="8"/>
+            <counter type="METHOD" missed="0" covered="1"/>
+        </class>
+        <sourcefile name="Single.java">
+            <line nr="3" mi="0" ci="3" mb="0" cb="0"/>
+            <line nr="5"/>
+            <line nr="8" ci="2" cb="1"/>
+            <counter type="INSTRUCTION" missed="2" covered="8"/>
+            <counter type="LINE" missed="1" covered="2"/>
+        </sourcefile>
+        <counter type="INSTRUCTION" missed="2" covered="8"/>
+        <counter type="LINE" missed="1" covered="2"/>
+    </package>
+    <package name="io/quarkus/bot/empty">
+        <counter type="INSTRUCTION" missed="4" covered="0"/>
+    </package>
+    <counter type="INSTRUCTION" missed="6" covered="8"/>
+    <counter type="LINE" missed="1" covered="2"/>
+</report>

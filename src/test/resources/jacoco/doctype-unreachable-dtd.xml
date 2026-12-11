@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The DOCTYPE points at a host that is guaranteed to refuse the connection immediately, and the
+  internal subset references an external parameter entity on the same host. Parsing this file
+  successfully proves that neither the external subset nor the external entity is fetched: any
+  attempt to resolve them would fail the parse instead.
+-->
+<!DOCTYPE report SYSTEM "http://127.0.0.1:1/report.dtd" [
+    <!ENTITY % unreachable SYSTEM "http://127.0.0.1:1/unreachable.dtd">
+    %unreachable;
+]>
+<report name="offline">
+    <package name="io/quarkus/bot/offline">
+        <sourcefile name="Offline.java">
+            <line nr="1" mi="0" ci="2" mb="0" cb="0"/>
+            <counter type="INSTRUCTION" missed="0" covered="2"/>
+        </sourcefile>
+        <counter type="INSTRUCTION" missed="0" covered="2"/>
+    </package>
+    <counter type="INSTRUCTION" missed="0" covered="2"/>
+</report>
