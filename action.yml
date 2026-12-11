@@ -22,6 +22,56 @@ inputs:
   pr-number:
     description: 'The number of the pull request'
     required: false
+  # jacoco-report
+  paths:
+    description: 'Comma separated paths of the generated jacoco xml files (supports wildcard glob pattern)'
+    required: false
+  min-coverage-overall:
+    description: 'The minimum code coverage that is required to pass for overall project'
+    required: false
+    default: '80'
+  min-coverage-changed-files:
+    description: 'The minimum code coverage that is required to pass for changed files'
+    required: false
+    default: '80'
+  title:
+    description: 'Optional title for the pull request comment'
+    required: false
+  update-comment:
+    description: 'Update the coverage report comment instead of creating new ones. Requires title to work properly.'
+    required: false
+    default: 'false'
+  comment-type:
+    description: 'Where to add the comment: pr_comment, summary, or both'
+    required: false
+    default: 'pr_comment'
+  skip-if-no-changes:
+    description: "Comment won't be added if there is no coverage information present for the files changed"
+    required: false
+    default: 'false'
+  pass-emoji:
+    description: 'Emoji shown when coverage is greater than the minimum coverage'
+    required: false
+    default: ':green_apple:'
+  fail-emoji:
+    description: 'Emoji shown when coverage is lower than the minimum coverage'
+    required: false
+    default: ':x:'
+  continue-on-error:
+    description: 'When there is an error do not fail the action, but log it'
+    required: false
+    default: 'true'
+  debug-mode:
+    description: 'Run the action in debug mode and get debug logs printed in the console'
+    required: false
+    default: 'false'
+outputs:
+  coverage-overall:
+    description: 'The overall coverage of the project'
+    value: ${{ steps.action.outputs.coverage-overall }}
+  coverage-changed-files:
+    description: 'The coverage of the files changed in the pull request'
+    value: ${{ steps.action.outputs.coverage-changed-files }}
 runs:
   using: "composite"
   steps:

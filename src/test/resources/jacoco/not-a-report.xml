@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<coverage name="not-a-jacoco-report">
+    <package name="io/quarkus/bot">
+        <sourcefile name="Single.java">
+            <line nr="3" mi="0" ci="3" mb="0" cb="0"/>
+        </sourcefile>
+    </package>
+</coverage>
